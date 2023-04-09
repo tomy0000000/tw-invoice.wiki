@@ -16,8 +16,14 @@ source env/bin/activate
 
 2. Download the test release on TestPyPI
 
-_Add `extra-index-url` so we can install other dependencies from standard PyPI_
+Only installing `tw_invoice`
 
 ```shell
---extra-index-url https://pypi.org/simple/
+pip install --upgrade tw_invoice --index-url 'https://test.pypi.org/simple/'
+```
+
+When installing from `requirements.txt` with other dependencies, add the `extra-index-url` parameters so that other dependencies cab be installed from standard PyPI
+
+```shell
+pip install -r requirements.txt --extra-index-url 'https://pypi.org/simple/'
 ```
