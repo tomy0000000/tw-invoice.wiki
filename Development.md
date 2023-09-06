@@ -3,7 +3,7 @@
 1. Bump version in `__init__.py`
 2. Manually dispatch test releases in GitHub Actions
 3. Testing with [instructions below](#testing-release-on-testpypi)
-4. Publish the release on GitHub by pushing version tag to trigger a stable release
+4. Publish the release on GitHub to trigger a stable release
 
 ## Testing release on TestPyPI
 
